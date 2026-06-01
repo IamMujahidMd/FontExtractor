@@ -1,0 +1,45 @@
+---
+const formats = [
+  { name: "PDF", desc: "Extract embedded TTF, OTF, CFF, Type1", ext: ".pdf" },
+  { name: "PSD", desc: "Photoshop document fonts & type layers", ext: ".psd" },
+  { name: "AI", desc: "Adobe Illustrator embedded outlines", ext: ".ai" },
+  { name: "SVG", desc: "Convert text to editable paths", ext: ".svg" },
+  { name: "TTF / OTF", desc: "Inspect OpenType tables and glyphs", ext: ".ttf" },
+  { name: "Images", desc: "Detect fonts from PNG, JPG, WEBP", ext: ".png" },
+];
+---
+
+<section id="formats" class="py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-widest text-brand-300">Supported formats</p>
+        <h2 class="mt-3 text-4xl md:text-5xl font-bold text-white tracking-tight">
+          Works with the files you already have.
+        </h2>
+        <p class="mt-4 text-lg text-gray-400">
+          From documents to design files to images — if a font is in there, we'll get it out.
+        </p>
+        <a
+          href="#app"
+          class="mt-8 inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-white btn-primary"
+        >
+          Try it free
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+        {formats.map((f) => (
+          <div class="glass rounded-xl p-4 hover:bg-white/[0.06] transition-colors">
+            <div class="font-mono text-xs text-brand-300 mb-2">{f.ext}</div>
+            <div class="text-white font-semibold">{f.name}</div>
+            <div class="mt-1 text-xs text-gray-400 leading-relaxed">{f.desc}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

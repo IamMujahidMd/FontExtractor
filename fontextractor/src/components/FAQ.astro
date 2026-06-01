@@ -1,0 +1,49 @@
+---
+const faqs = [
+  {
+    q: "Is my file uploaded to a server?",
+    a: "No. FontExtractor runs entirely in your browser using WebAssembly. The file is processed inside a sandboxed worker on your device and is never transmitted anywhere.",
+  },
+  {
+    q: "What font formats can I export?",
+    a: "You can export the extracted fonts as TTF, OTF, WOFF, WOFF2, or as individual glyph SVGs. Conversion happens locally.",
+  },
+  {
+    q: "Can I extract multiple fonts from one file?",
+    a: "Yes. PDFs and other container formats can hold many embedded fonts. We detect and list every one so you can pick what you need.",
+  },
+  {
+    q: "Do you support subset fonts?",
+    a: "Subset fonts are detected just like full ones. We reconstruct what's available and clearly mark the character coverage so you know what you're getting.",
+  },
+  {
+    q: "Is it free to use?",
+    a: "Yes. The web app is free for personal and commercial use. A Pro tier adds batch processing, CLI access, and team workspaces.",
+  },
+];
+---
+
+<section id="faq" class="py-24">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <p class="text-sm font-semibold uppercase tracking-widest text-brand-300">FAQ</p>
+      <h2 class="mt-3 text-4xl md:text-5xl font-bold text-white tracking-tight">
+        Frequently asked questions
+      </h2>
+    </div>
+
+    <div class="space-y-3">
+      {faqs.map((f) => (
+        <details class="group glass rounded-xl p-5 [&_summary::-webkit-details-marker]:hidden">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="text-white font-medium">{f.q}</span>
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </summary>
+          <p class="mt-3 text-gray-400 leading-relaxed text-sm">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

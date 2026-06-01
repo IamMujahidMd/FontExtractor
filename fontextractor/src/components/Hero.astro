@@ -1,0 +1,80 @@
+---
+---
+
+<section class="relative overflow-hidden pt-20 pb-28 md:pt-28 md:pb-36">
+  <div class="glow bg-brand-600 w-[480px] h-[480px] -top-32 -left-24"></div>
+  <div class="glow bg-sky-500 w-[420px] h-[420px] top-10 -right-24"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6 text-center">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass text-xs text-gray-300 mb-8 fade-in-up">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      100% browser-based — your files never leave your device
+    </div>
+
+    <h1 class="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-[1.05] fade-in-up">
+      Extract fonts from <br class="hidden sm:block" />
+      <span class="gradient-text">any file, instantly.</span>
+    </h1>
+
+    <p class="mt-7 max-w-2xl mx-auto text-lg md:text-xl text-gray-300/90 fade-in-up">
+      Pull embedded typefaces out of PDFs, PSDs, Illustrator files, SVGs, and images.
+      Inspect every glyph and download production-ready font files in seconds.
+    </p>
+
+    <div class="mt-10 flex flex-col sm:flex-row gap-3 justify-center fade-in-up">
+      <a
+        href="#app"
+        class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-base font-semibold text-white btn-primary"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Drop a file to extract
+      </a>
+      <a
+        href="#how"
+        class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-base font-semibold text-white btn-ghost"
+      >
+        See how it works
+      </a>
+    </div>
+
+    <div class="mt-16 relative max-w-5xl mx-auto fade-in-up">
+      <div class="glass rounded-2xl p-4 sm:p-6 shadow-2xl shadow-brand-900/40">
+        <div class="flex items-center gap-2 mb-4">
+          <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+          <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+          <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+          <span class="ml-3 text-xs text-gray-400 font-mono">fontextractor.app</span>
+        </div>
+
+        <div class="rounded-xl border-2 border-dashed border-white/10 bg-black/30 p-10 sm:p-16 text-center">
+          <div class="mx-auto w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-500/20 to-sky-400/20 border border-white/10 flex items-center justify-center mb-5 float">
+            <svg class="w-8 h-8 text-brand-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 16V4m0 0l-4 4m4-4l4 4M4 20h16" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p class="text-gray-200 text-lg font-medium">Drop your file here</p>
+          <p class="text-gray-400 text-sm mt-1">PDF · PSD · AI · SVG · PNG · JPG · TTF · OTF</p>
+          <button class="mt-5 inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium text-white btn-ghost">
+            Choose a file
+          </button>
+        </div>
+
+        <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
+          {[
+            { name: "Inter-Regular", format: "OTF", size: "212 KB" },
+            { name: "Playfair-Bold", format: "TTF", size: "186 KB" },
+            { name: "JetBrainsMono", format: "TTF", size: "94 KB" },
+            { name: "Custom-A", format: "OTF", size: "147 KB" },
+          ].map((f) => (
+            <div class="rounded-lg bg-white/[0.03] border border-white/5 p-3">
+              <div class="text-xs text-gray-400">{f.format} · {f.size}</div>
+              <div class="mt-1 text-sm text-white font-medium truncate">{f.name}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

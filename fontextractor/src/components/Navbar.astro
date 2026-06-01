@@ -1,0 +1,38 @@
+---
+const links = [
+  { href: "#features", label: "Features" },
+  { href: "#how", label: "How it works" },
+  { href: "#formats", label: "Formats" },
+  { href: "#faq", label: "FAQ" },
+];
+---
+
+<header class="sticky top-0 z-50 border-b border-white/5 backdrop-blur-md bg-[#050511]/70">
+  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2 font-semibold text-white">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-500 to-sky-400 flex items-center justify-center font-bold text-white">F</span>
+      <span class="text-lg tracking-tight">FontExtractor</span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm text-gray-300">
+      {links.map((l) => (
+        <a href={l.href} class="hover:text-white transition-colors">{l.label}</a>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a href="#app" class="hidden sm:inline-flex items-center text-sm text-gray-300 hover:text-white transition-colors">
+        Sign in
+      </a>
+      <a
+        href="#app"
+        class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium text-white btn-primary"
+      >
+        Launch app
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
